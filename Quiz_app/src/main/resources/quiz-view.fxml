@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="org.example.QuizController" prefWidth="500" prefHeight="400">
+    <Label fx:id="questionLabel" layoutX="50" layoutY="50" prefWidth="400" wrapText="true" style="-fx-font-size:16px;"/>
+
+    <Button fx:id="optionA" layoutX="50" layoutY="120" prefWidth="180" onAction="#handleOption"/>
+    <Button fx:id="optionB" layoutX="270" layoutY="120" prefWidth="180" onAction="#handleOption"/>
+    <Button fx:id="optionC" layoutX="50" layoutY="180" prefWidth="180" onAction="#handleOption"/>
+    <Button fx:id="optionD" layoutX="270" layoutY="180" prefWidth="180" onAction="#handleOption"/>
+</AnchorPane>
